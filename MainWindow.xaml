@@ -1,0 +1,62 @@
+<Window x:Class="StarExecutor.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="STAR EXECUTOR" Height="700" Width="1200"
+        Background="#1e1e2e">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="150"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="250"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="100"/>
+        </Grid.RowDefinitions>
+
+        <!-- Columna Izquierda: Explorador de Scripts (Script Explorer) -->
+        <StackPanel Grid.Row="0" Grid.Column="0" Margin="5">
+            <TextBlock Text="📂 Scripts" Style="{StaticResource HeaderStyle}"/>
+            <TreeView Name="ScriptTreeView" />
+        </StackPanel>
+
+        <!-- Área Central: Editor y Consola -->
+        <Grid Grid.Row="0" Grid.Column="1" Margin="5">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="auto"/>
+            </Grid.RowDefinitions>
+            
+            <!-- Editor de Código (Code Editor) -->
+            <TextBox Name="CodeEditor" Grid.Row="0" 
+                     Background="#252536" Foreground="White" 
+                     VerticalScrollBarVisibility="Auto" Margin="0,0,0,5"
+                     TextWrapping="NoWrap" FontSize="13" FontFamily="Consolas"/>
+            
+            <!-- Barra de Botones de Control -->
+            <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,5,0,0">
+                <Button x:Name="BtnExecute" Content="▶️ Execute" Width="120" Margin="5,0"/>
+                <Button x:Name="BtnStop" Content="⏹️ Stop" Width="120" Margin="5,0" Background="#880000"/>
+                <Button x:Name="BtnClear" Content="🗑️ Clear" Width="100" Margin="5,0"/>
+                <Button x:Name="BtnSave" Content="💾 Save" Width="80" Margin="5,0"/>
+                <Button x:Name="BtnOpen" Content="📂 Open" Width="80" Margin="5,0"/>
+            </StackPanel>
+        </Grid>
+
+        <!-- Columna Derecha: Consola Integrada (Console) -->
+        <StackPanel Grid.Row="0" Grid.Column="2" Margin="5,0,5,0">
+            <TextBlock Text="💻 Console" Style="{StaticResource HeaderStyle}"/>
+            <ScrollViewer Name="ConsoleOutput" Background="#000000" 
+                        VerticalScrollBarVisibility="Auto" Padding="5">
+                <TextBlock x:Name="ConsoleTextBlock" Foreground="#cccccc" TextWrapping="Wrap"/>
+            </ScrollViewer>
+        </StackPanel>
+        
+        <!-- Barra de Estado (Status Bar) -->
+        <StatusBar Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="3" Background="#0a0a15">
+            <StatusBarItem>
+                <TextBlock Name="StatusTextBlock" Foreground="#cccccc" Text="Ready. Await development steps."/>
+            </StatusBarItem>
+        </StatusBar>
+    </Grid>
+</Window>

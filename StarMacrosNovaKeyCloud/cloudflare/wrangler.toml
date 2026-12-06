@@ -1,0 +1,20 @@
+name = "star-macros-key"
+main = "src/index.js"
+compatibility_date = "2026-12-02"
+workers_dev = true
+
+[vars]
+SERVICE_NAME = "StarMacrosNovaKeyCloud"
+VERSION = "8.0"
+LINKVERTISE_URL = "https://link-hub.net/6490294/Fut7ACJ0rn7A"
+START_REQUIRED = "1"
+
+# Created with: wrangler d1 create star-macros-key
+# Paste the returned database_id below.
+[[d1_databases]]
+binding = "DB"
+database_name = "star-macros-key"
+database_id = "7a537e8c-fc53-49ef-a4cb-304191b3145a"
+
+[observability]
+enabled = true

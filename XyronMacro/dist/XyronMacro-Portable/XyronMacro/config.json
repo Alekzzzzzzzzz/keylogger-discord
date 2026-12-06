@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "active_profile": "Fortnite",
+  "settings": {
+    "language": "es",
+    "accent": "#F5353C",
+    "animations": true,
+    "autostart": false,
+    "minimize_to_tray": true,
+    "close_to_tray": false,
+    "notifications": true,
+    "master_enabled": true,
+    "window_opacity": 100,
+    "always_on_top": false,
+    "overlay_mode": false,
+    "overlay_opacity": 92,
+    "overlay_x": 1589,
+    "overlay_y": 24,
+    "exit_hotkey_enabled": true,
+    "exit_hotkey": "q"
+  },
+  "profiles": {
+    "Fortnite": {
+      "instabuild": {
+        "enabled": true,
+        "activation": {
+          "kind": "key",
+          "id": "f"
+        },
+        "block_original": true,
+        "steps": [
+          {
+            "kind": "key",
+            "id": "q",
+            "delay": 45,
+            "hold": 0
+          },
+          {
+            "kind": "key",
+            "id": "w",
+            "delay": 45,
+            "hold": 0
+          },
+          {
+            "kind": "key",
+            "id": "e",
+            "delay": 45,
+            "hold": 0
+          },
+          {
+            "kind": "key",
+            "id": "r",
+            "delay": 45,
+            "hold": 0
+          }
+        ]
+      },
+      "drag": {
+        "enabled": false,
+        "start": {
+          "kind": "button",
+          "id": "left"
+        },
+        "confirm": {
+          "kind": "button",
+          "id": "right"
+        },
+        "block_original": true,
+        "delay": 60,
+        "steps": [
+          {
+            "kind": "button",
+            "id": "left",
+            "delay": 30,
+            "hold": 0
+          },
+          {
+            "kind": "button",
+            "id": "right",
+            "delay": 30,
+            "hold": 0
+          }
+        ]
+      },
+      "editaction": {
+        "enabled": false,
+        "edit_key": {
+          "kind": "button",
+          "id": "right"
+        },
+        "object_key": {
+          "kind": "key",
+          "id": "e"
+        },
+        "block_original": true,
+        "actions": [
+          {
+            "kind": "key",
+            "id": "1",
+            "delay": 70,
+            "hold": 0
+          }
+        ]
+      }
+    },
+    "Personalizado": {
+      "instabuild": {
+        "enabled": false,
+        "activation": {
+          "kind": "key",
+          "id": "f"
+        },
+        "block_original": true,
+        "steps": [
+          {
+            "kind": "key",
+            "id": "q",
+            "delay": 60,
+            "hold": 0
+          },
+          {
+            "kind": "key",
+            "id": "w",
+            "delay": 60,
+            "hold": 0
+          }
+        ]
+      },
+      "drag": {
+        "enabled": false,
+        "start": {
+          "kind": "button",
+          "id": "left"
+        },
+        "confirm": {
+          "kind": "button",
+          "id": "right"
+        },
+        "block_original": true,
+        "delay": 60,
+        "steps": [
+          {
+            "kind": "button",
+            "id": "left",
+            "delay": 30,
+            "hold": 0
+          },
+          {
+            "kind": "button",
+            "id": "right",
+            "delay": 30,
+            "hold": 0
+          }
+        ]
+      },
+      "editaction": {
+        "enabled": false,
+        "edit_key": {
+          "kind": "button",
+          "id": "right"
+        },
+        "object_key": {
+          "kind": "key",
+          "id": "e"
+        },
+        "block_original": true,
+        "actions": [
+          {
+            "kind": "key",
+            "id": "1",
+            "delay": 70,
+            "hold": 0
+          }
+        ]
+      }
+    }
+  }
+}

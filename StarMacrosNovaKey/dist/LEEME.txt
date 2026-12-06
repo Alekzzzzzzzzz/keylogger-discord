@@ -1,0 +1,43 @@
+STAR MACROS NOVA KEY 7.0
+MADE BY ALEKZ
+Discord: https://discord.gg/GZPgQEV6Q
+
+1. Ejecuta StarMacrosNovaKey.exe como administrador.
+2. Entra en SERVICIO. La web y el túnel se inician solos.
+3. Pulsa ABRIR WEB u OBTENER CLAVE.
+4. Completa Linkvertise, vuelve a la web y copia tu clave diaria.
+5. Pega la clave en SERVICIO > CLAVE DIARIA y pulsa CHECK KEY.
+6. Cuando aparezca CLAVE VÁLIDA, abre Fortnite y usa tus teclas.
+
+La clave se revalida cada 5 segundos y caduca a medianoche UTC.
+Sin una clave válida el macro queda bloqueado.
+
+Puedes cerrar la ventana con la X: Nova se oculta en la bandeja y la
+web sigue online. La opción INICIAR CON WINDOWS crea dos tareas:
+una abre Nova al iniciar sesión y otra la reabre cada 5 minutos si se
+cierra o falla, adoptando la web que ya estaba corriendo. Puedes
+desactivarlas en SERVICIO.
+
+Requisitos:
+- Windows 10/11 y .NET Framework 4.x.
+- Python 3.10 o superior (solo biblioteca estándar).
+- Conexión a internet para obtener una clave nueva.
+- cloudflared.exe ya viene incluido en la carpeta tools.
+
+Si el túnel no consigue una URL pública, la web sigue funcionando en
+local (http://127.0.0.1:8787) para verificar una clave ya emitida.
+Nova reintenta el enlace público sola, con espera creciente, sin apagar
+la web local.
+Si la web no arranca, comprueba que Python está instalado y que el
+puerto 8787 está libre.
+
+Datos:
+%APPDATA%\XyronMacro\StarMacrosNovaKey.ini
+%APPDATA%\XyronMacro\StarMacrosNovaKey.log
+%APPDATA%\XyronMacro\StarMacrosNovaKey-web.log
+%APPDATA%\XyronMacro\StarMacrosNovaKey-keys.json
+
+AVISO:
+Usar macros puede infringir las normas de Fortnite y provocar
+sanciones en tu cuenta. Úsalo bajo tu propia responsabilidad.
+Este proyecto no está afiliado a Epic Games.

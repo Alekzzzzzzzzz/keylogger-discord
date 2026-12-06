@@ -1,0 +1,5 @@
+# Ejecución
+PySide6==6.12.0
+
+# Solo para generar el instalador / portable
+pyinstaller==6.22.3

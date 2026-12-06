@@ -1,0 +1,30 @@
+STARMACROSNOVA 6.0
+=================
+
+Macro nativo para Windows. Sin AutoHotkey, sin cuentas, sin keys.
+
+USO
+---
+1. Ejecuta StarMacrosNova.exe como administrador.
+2. Elige tus teclas haciendo clic en las tarjetas.
+3. Pulsa APLICAR.
+4. En Fortnite usa tu disparador (E por defecto) y tu seleccion (P por defecto).
+5. OCULTAR deja el programa en la bandeja.
+
+CONFIGURACION
+-------------
+%APPDATA%\XyronMacro\StarMacrosNova.ini
+%APPDATA%\XyronMacro\StarMacrosNova.log
+
+Puedes abrir la carpeta desde PERFILES > ABRIR CARPETA.
+
+CREDITOS
+--------
+MADE BY ALEKZ
+https://discord.gg/GZPgQEV6Q
+
+AVISO
+-----
+Usar macros puede infringir las normas de Fortnite y provocar sanciones
+en tu cuenta. Este software se proporciona tal cual, sin garantias.
+Usalo bajo tu propia responsabilidad.

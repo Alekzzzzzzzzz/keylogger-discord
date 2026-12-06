@@ -1,0 +1,5 @@
+Xyron Macro Portable
+====================
+1. Ejecuta XyronMacro\XyronMacro.exe
+2. Tu configuración se guarda en XyronMacro\config.json
+3. No instala nada ni escribe en el registro de Windows.

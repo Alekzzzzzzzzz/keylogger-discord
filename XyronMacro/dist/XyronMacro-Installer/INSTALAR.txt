@@ -1,0 +1,5 @@
+Xyron Macro — instalador de usuario
+==================================
+Doble clic en INSTALAR.bat. No pide permisos de administrador.
+Se instala en %LOCALAPPDATA%\XyronMacro y crea un acceso directo.
+Para desinstalar, ejecuta uninstall.ps1 desde esa carpeta.
